@@ -12,6 +12,7 @@ const SITE = {
 const PAGES = [
   ["index.html", "Home"],
   ["sunshine.html", "Sunshine"],
+  ["yoga.html", "Yoga"],
   ["darkness.html", "Darkness"],
   ["photography.html", "Photography"],
   ["free.html", "Free Library"],
