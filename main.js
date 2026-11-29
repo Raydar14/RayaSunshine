@@ -29,7 +29,7 @@ const PAGES = [
   const header = document.getElementById("site-header");
   if (header) {
     header.outerHTML = `<nav class="nav">
-  <a class="brand" href="index.html"><img src="assets/raya-sun-logo.png" alt="Raya Sun logo"><span>RAYA SUN</span></a>
+  <a class="brand" href="index.html"><img src="assets/raya-sun-logo.svg" alt="Raya Sun logo"><span>RAYA SUN</span></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
   <ul id="nav-list">${navItems}</ul>
 </nav>`;
@@ -53,7 +53,7 @@ const PAGES = [
   const footer = document.getElementById("site-footer");
   if (footer) {
     footer.outerHTML = `<footer class="site-footer"><div class="wrap">
-  <div><strong>Raya Sun</strong><br>Sunshine and Darkness.</div>
+  <div><img src="assets/raya-sun-logo.svg" alt=""><strong>Raya Sun</strong><br>Sunshine and Darkness.</div>
   <div class="links">${socials}<a href="links.html">All links</a></div>
   <p class="disclaimer">Everything on this site is for education and inspiration. It is not medical, mental health, or other clinical advice. Check with your doctor before starting any new movement practice.</p>
 </div></footer>`;
